@@ -166,6 +166,6 @@ This project successfully analyzed Superstore sales data and identified importan
 
 # Author
 
-Kantipudi Sahithi
+Motati Madhu Sudhan Reddy
 
 Synent Technologies Data Science Internship
